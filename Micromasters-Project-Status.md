@@ -1,4 +1,4 @@
-Learning Objects Repository for Education (LORE)
+Micromasters
 ============
 
 Description

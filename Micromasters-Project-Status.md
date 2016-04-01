@@ -30,4 +30,4 @@ Scope
 
 Developer Resources and Test Data
 ---------------------------------
-- See https://github.com/mitodl/micromasters/wiki/SCM-Micromasters-Resources
+- [SCM courses](https://github.com/mitodl/micromasters/wiki/SCM-Micromasters-Resources)

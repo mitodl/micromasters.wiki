@@ -14,7 +14,7 @@ Course runs on edX (as of 4/1/16)
 - [CTL.SC3x 2T2016](https://courses.edx.org/courses/course-v1:MITx+CTL.SC3x+2T2016/info)
 - [CTL.SC4x 1T2017](https://courses.edx.org/courses/course-v1:MITx+CTL.SC4x+1T2017/info)
 
-Archived course runs
+OLX archives of course runs
 ----------------
 
 - [CTL.SC1x aka ESD.SCM1x 3T2014](https://github.mit.edu/edX-Archives/edX-Archive-CTLSC1x-3T2014)

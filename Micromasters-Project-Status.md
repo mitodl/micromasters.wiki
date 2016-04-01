@@ -27,3 +27,7 @@ Blockers
 Scope
 ------------
 - Working with Supply Chain Management micromasters for now
+
+Developer Resources and Test Data
+---------------------------------
+- See https://github.com/mitodl/micromasters/wiki/SCM-Micromasters-Resources

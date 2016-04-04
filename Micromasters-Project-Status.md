@@ -4,6 +4,13 @@ Micromasters
 Description
 ------------
 
+The MicroMasters Portal at MIT is a single-point website to:
+
+- Provide a tailored experience for MicroMasters learners and gather comprehensive data on MicroMasters learners 
+- Create a unified umbrella for all Micromasters offerings by MIT
+- Serve as a marketing engine for edx and the MIT departments that will offer Micromasters programs. 
+
+
 Project Details
 ---------------
 

@@ -14,7 +14,7 @@ The MicroMasters Portal at MIT is a single-point website to:
 Project Details
 ---------------
 
-- Google Doc
+- [Micromasters Portal](https://goo.gl/tsUTSO) project description shared with ODL Product Council
 - [Current Screen designs](https://invis.io/KR6FYCZTX)
 - CI site
 - GitHub repository

@@ -24,8 +24,8 @@ Project Details
 Status
 -------
 - working on release 0.1.0
-- Working on student dashboard
-- working student profile
+- working on student dashboard: enrollments, final grades
+- working on student profile
 
 Blockers
 ------------------

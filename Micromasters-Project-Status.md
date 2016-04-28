@@ -23,9 +23,11 @@ Project Details
 
 Status
 -------
-- working on release 0.1.0
-- working on student dashboard: enrollments, final grades
-- working on student profile
+- login via edX account is functional
+- Basic student dashboard (/dashboard/) works
+- working on release 0.6.0
+- working on enhanced student profile
+- researching CMS options for static program content
 
 Blockers
 ------------------

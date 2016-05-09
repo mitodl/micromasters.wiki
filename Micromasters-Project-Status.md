@@ -16,7 +16,7 @@ Project Details
 
 - [Micromasters Portal](https://goo.gl/tsUTSO) project description shared with ODL Product Council
 - [Current Screen designs](https://invis.io/KR6FYCZTX)
-- CI site
+- [CI site](https://micromasters-ci.herokuapp.com)
 - [GitHub repository](https://github.com/mitodl/micromasters)
 - [GitHub issue tracker](https://github.com/mitodl/micromasters/issues)
 - [Open Pull requests](https://github.com/mitodl/micromasters/pulls)

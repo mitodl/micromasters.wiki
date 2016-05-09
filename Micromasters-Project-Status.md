@@ -25,7 +25,7 @@ Status
 -------
 - login via edX account is functional
 - Basic student dashboard (/dashboard/) works
-- working on release 0.6.0
+- working on release 0.7.0
 - working on enhanced student profile
 - researching CMS options for static program content
 
@@ -36,6 +36,7 @@ Blockers
 Scope
 ------------
 - Working with Supply Chain Management micromasters for now
+- We expect at least one more micromasters program this year
 
 Developer Resources and Test Data
 ---------------------------------

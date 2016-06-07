@@ -24,10 +24,12 @@ Project Details
 Status
 -------
 - login via edX account is functional
+- edX APIs finally in place for complete UX. After testing we can go live. 
 - Basic student dashboard (/dashboard/) works
-- working on release 0.7.0
-- working on enhanced student profile
-- researching CMS options for static program content
+- Student enrollment / enhanced profile works, but we are improving it
+- Basic student detail view works (/users/<username>/) but privacy settings need work
+- Initial version of CMS in place, needs more work and documentation
+- working on release 0.11.0
 
 Blockers
 ------------------

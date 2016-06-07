@@ -23,13 +23,12 @@ Project Details
 
 Status
 -------
-- login via edX account is functional
-- edX APIs finally in place for complete UX. After testing we can go live. 
+* Currently on pre-release version 0.10.0
+- login via edX account is functional and can be supported on all edx.org servers
 - Basic student dashboard (/dashboard/) works
-- Student enrollment / enhanced profile works, but we are improving it
-- Basic student detail view works (/users/<username>/) but privacy settings need work
+- Student enrollment / enhanced profile works
+- Basic student detail view works (/users/<username>/) but access is limited to viewing own profile only
 - Initial version of CMS in place, needs more work and documentation
-- working on release 0.11.0
 
 Blockers
 ------------------

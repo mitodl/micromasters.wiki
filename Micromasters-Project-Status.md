@@ -27,7 +27,7 @@ Status
 - login via edX account is functional and can be supported on all edx.org servers
 - Basic student dashboard (/dashboard/) works
 - Student enrollment / enhanced profile works
-- Basic student detail view works (/users/<username>/) but access is limited to viewing own profile only
+- Basic student detail view works (/users/[username]/) but access is limited to viewing own profile only
 - Initial version of CMS in place, needs more work and documentation
 
 Blockers

@@ -15,7 +15,7 @@ Project Details
 ---------------
 
 - [Micromasters Portal](https://goo.gl/tsUTSO) project description shared with ODL Product Council
-- [Current Screen designs](https://invis.io/9B804AMXA)
+- [Screen designs](https://projects.invisionapp.com/d/main#/projects/8032462) (slightly behind current implementation, particularly in colors and home page copy)
 - [CI site](https://micromasters-ci.herokuapp.com)
 - [GitHub repository](https://github.com/mitodl/micromasters)
 - [GitHub issue tracker](https://github.com/mitodl/micromasters/issues)
@@ -23,12 +23,14 @@ Project Details
 
 Status
 -------
-* Currently on pre-release version 0.10.0
+* Currently on pre-release version 0.19.0
 - login via edX account is functional and can be supported on all edx.org servers
 - Basic student dashboard (/dashboard/) works
 - Student enrollment / enhanced profile works
 - Basic student detail view works (/users/[username]/) but access is limited to viewing own profile only
-- Initial version of CMS in place, needs more work and documentation
+- CMS is functional; allows course teams to manage program pages
+- Course staff can search and e-mail learners
+- Financial Aid and ecommerce are functional for programs that offer it
 
 Blockers
 ------------------
@@ -36,8 +38,8 @@ Blockers
 
 Scope
 ------------
-- Working with Supply Chain Management micromasters for now
-- We expect at least one more micromasters program this year
+- Working with Supply Chain Management and DEDP micromasters 
+- We expect 2 or 3 more micromasters programs next year
 
 Developer Resources and Test Data
 ---------------------------------

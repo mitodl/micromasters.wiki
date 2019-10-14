@@ -25,7 +25,7 @@ Project Details
 Status
 -------
 * In production since 2017
-- login via edX account is functional and can be supported on all edx.org servers
+- login via edX account supported on all edx.org servers
 
 Blockers
 ------------------

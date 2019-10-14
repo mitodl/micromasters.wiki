@@ -15,7 +15,6 @@ Project Details
 ---------------
 
 - [Micromasters Portal](https://goo.gl/tsUTSO) project description shared with ODL Product Council
-- [Screen designs](https://projects.invisionapp.com/d/main#/projects/8032462) (slightly behind current implementation, particularly in colors and home page copy)
 - [CI site](https://micromasters-ci.herokuapp.com)
 - [GitHub repository](https://github.com/mitodl/micromasters)
 - [GitHub issue tracker](https://github.com/mitodl/micromasters/issues)
